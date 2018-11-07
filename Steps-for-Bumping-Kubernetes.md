@@ -19,6 +19,6 @@ Create a issue in kubo-release titled: "Bump Kubernetes to version: [version]". 
 
 - [ ] Fix or create stories for any changes that need to happen. Tip: sometimes the deploy will succeed however the component may be silently failing. Its good practice to check the logs of the major components to make sure things are running.  
 
-- [ ] Option: Push changes to a branch (off of develop) and file a PR. 
+- [ ] Once confident about the changes, run `bosh upload-blobs` and commit the changes. It may be appropriate to create a branch off `develop` and file a PR. 
 
 - [ ] Remove `config/private.yml`
